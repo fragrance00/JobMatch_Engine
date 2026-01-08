@@ -1,0 +1,151 @@
+{
+  "top_skills": [
+    {
+      "skill": "management",
+      "count": 681,
+      "category": "soft_skills"
+    },
+    {
+      "skill": "communication",
+      "count": 622,
+      "category": "soft_skills"
+    },
+    {
+      "skill": "analytical",
+      "count": 286,
+      "category": "soft_skills"
+    },
+    {
+      "skill": "leadership",
+      "count": 268,
+      "category": "soft_skills"
+    },
+    {
+      "skill": "problem solving",
+      "count": 236,
+      "category": "soft_skills"
+    },
+    {
+      "skill": "sql",
+      "count": 88,
+      "category": "databases"
+    },
+    {
+      "skill": "go",
+      "count": 85,
+      "category": "languages"
+    },
+    {
+      "skill": "r",
+      "count": 83,
+      "category": "languages"
+    },
+    {
+      "skill": "cloud",
+      "count": 75,
+      "category": "cloud"
+    },
+    {
+      "skill": "critical thinking",
+      "count": 70,
+      "category": "soft_skills"
+    }
+  ],
+  "top_salaries": [
+    {
+      "role": "commercial",
+      "avg": 308333,
+      "count": 3
+    },
+    {
+      "role": "conseiller",
+      "avg": 301600,
+      "count": 2
+    },
+    {
+      "role": "director",
+      "avg": 259080,
+      "count": 5
+    },
+    {
+      "role": "principal",
+      "avg": 250720,
+      "count": 7
+    },
+    {
+      "role": "nurse",
+      "avg": 250000,
+      "count": 1
+    },
+    {
+      "role": "equities",
+      "avg": 250000,
+      "count": 1
+    },
+    {
+      "role": "licensed",
+      "avg": 237465,
+      "count": 11
+    },
+    {
+      "role": "test",
+      "avg": 227900,
+      "count": 1
+    },
+    {
+      "role": "staff",
+      "avg": 227758,
+      "count": 10
+    },
+    {
+      "role": "life",
+      "avg": 226000,
+      "count": 2
+    }
+  ],
+  "top_locations": [
+    {
+      "location": "remote",
+      "count": 215
+    },
+    {
+      "location": "new york, ny",
+      "count": 106
+    },
+    {
+      "location": "united states",
+      "count": 44
+    },
+    {
+      "location": "san francisco, ca",
+      "count": 22
+    },
+    {
+      "location": "255 greenwich street, manhattan, ny 10007",
+      "count": 18
+    },
+    {
+      "location": "new york, ny 10001",
+      "count": 16
+    },
+    {
+      "location": "new york, ny 10172",
+      "count": 10
+    },
+    {
+      "location": "paris (75)",
+      "count": 10
+    },
+    {
+      "location": "frisco, tx",
+      "count": 8
+    },
+    {
+      "location": "california",
+      "count": 8
+    }
+  ],
+  "total": 1000,
+  "remote": 216,
+  "valid_salaries": 805
+}
